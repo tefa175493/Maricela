@@ -1,0 +1,32 @@
+MARICELA TIÑE | HIERBAS Y LIMPIAS ANCESTRALES
+PORTADA PARA REDES SOCIALES + MODALES SIN BARRAS VISIBLES
+=========================================================
+
+Para ver: descomprime el ZIP y abre index.html.
+Para publicar: sube todos los archivos y conserva la carpeta assets.
+
+VISTA PREVIA AL COMPARTIR
+Imagen: assets/maricela-tine-compartir.jpg (1200 x 1200).
+Se incluyeron título, descripción y metadatos Open Graph y Twitter.
+La URL definitiva del hosting todavía no se ha confirmado.
+En index.html, sustituye estos valores por las URL públicas absolutas:
+- og:url: ruta pública de la página (ej. https://tudominio.com/maricela/)
+- og:image y twitter:image: ruta pública de la portada (ej.
+  https://tudominio.com/maricela/assets/maricela-tine-compartir.jpg).
+La página y su imagen deben abrir sin autenticación.
+Se usan referencias relativas provisionalmente; para máxima compatibilidad
+con WhatsApp y otras redes, configura las URL absolutas antes de compartir.
+Las plataformas pueden demorar en renovar una vista previa almacenada.
+
+MENTA
+Toca a Menta una vez para activar la voz del navegador; luego narra
+las secciones durante el desplazamiento. Tócala de nuevo para silenciar.
+
+WHATSAPP
+En app.js, configura CONTACT.whatsapp con el número real y el código 593,
+sin el signo + ni espacios; CONTACT.display es el número que se muestra.
+El número sigue pendiente de confirmar.
+
+CATÁLOGO
+Las variedades son ejemplos informativos con imágenes ilustrativas.
+Maricela confirma disponibilidad y precios. Datos bancarios y QR no incluidos.
